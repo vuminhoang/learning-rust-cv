@@ -1,4 +1,4 @@
-// run: cargo run --example mutable
+// run: cargo run --example ex02_mutable
 fn main() {
     let a = 1;
     let mut b = 2; // b là một biến mutable, có thể thay đổi giá trị sau khi đã gán

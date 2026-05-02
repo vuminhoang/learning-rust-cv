@@ -1,4 +1,4 @@
-// run: cargo run --example async-await
+// run: cargo run --example ex08_async_await
 
 use tokio::time::{sleep, Duration, Instant};
 
@@ -28,4 +28,4 @@ async fn main() {
     println!("Thời gian: {:.2?}", start.elapsed());
 }
 
-// xem thêm giải thích tại async-await.md
+// xem thêm giải thích tại ex08_async_await.md

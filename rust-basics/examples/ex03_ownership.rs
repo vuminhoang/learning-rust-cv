@@ -1,4 +1,4 @@
-// run: cargo run --example ownership
+// run: cargo run --example ex03_ownership
 
 fn main() {
     let s = String::from("just testing"); // s là một String, có ownership của chuỗi "just testing"

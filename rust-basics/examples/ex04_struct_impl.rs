@@ -1,4 +1,4 @@
-// run: cargo run --example struct-impl
+// run: cargo run --example ex04_struct_impl
 
 struct Car {
     name: String,

@@ -1,4 +1,4 @@
-// run: cargo run --example thread-channel-p2
+// run: cargo run --example ex07_thread_channel_p2
 use std::thread;
 use std::sync::mpsc;
 

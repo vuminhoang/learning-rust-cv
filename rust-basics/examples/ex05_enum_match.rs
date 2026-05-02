@@ -1,4 +1,4 @@
-// run: cargo run --example enum-match
+// run: cargo run --example ex05_enum_match
 enum Message {
     Quit,
     Move { x: i32, y: i32 },
