@@ -2,6 +2,10 @@
 
 Ghi chú học Rust cơ bản. Mỗi file trong `examples/` là một bài học độc lập.
 
+## Tài liệu
+
+- [Ghi chú về Cargo](docs/cargo.md)
+
 ## Thứ tự đọc
 
 | # | File | Chủ đề |
